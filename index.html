@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biodata – Ahmad Ferdian</title>
+<meta name="theme-color" content="#0a2fa8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{if(!sessionStorage.getItem('entered'))document.documentElement.className='gate'}catch(e){}</script>
+</head>
+<body data-page="home">
+<div class="water" id="water" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="hud"><div class="date"><span id="tgl">10/21</span> <span id="hari">Rabu</span></div><div class="hudr"><button class="snd" id="anm" aria-pressed="true">Animasi: nyala</button><button class="snd" id="snd" aria-pressed="true">Suara: nyala</button><button class="snd mus" id="mus" aria-pressed="true" aria-label="Nyalakan atau matikan musik"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="mt">Musik: nyala</span></button><button class="snd nxt" id="nxt" aria-label="Lagu berikutnya" hidden>&#9197;</button><button class="snd npo" id="npo" aria-label="Buka pemutar lagu" aria-expanded="false" hidden>&#9834;<span class="npl"> Lagu</span></button><input class="vol snd" id="vol" type="range" min="0" max="100" value="60" aria-label="Volume musik"></div></div>
+<div id="start" role="button" tabindex="0" aria-label="Klik atau tekan tombol apa saja untuk masuk">
+  <div class="sti">
+    <span class="rank">Selamat datang</span>
+    <div class="stt">Biodata</div>
+    <div class="stn">Ahmad Ferdian</div>
+    <p class="stp">Klik atau tekan tombol apa saja</p>
+    <p class="sts">Nyalakan suara untuk pengalaman terbaik</p>
+  </div>
+</div>
+<div class="home enter" id="home">
+  <div class="ghost" aria-hidden="true">MENU</div>
+  <div class="wheel" aria-hidden="true"></div>
+  <div class="hero" aria-hidden="true"><img class="on" src="foto/foto1.jpg" alt=""><img src="foto/foto2.jpg" alt=""><img src="foto/foto3.jpg" alt=""><img src="foto/foto4.jpg" alt=""><img src="foto/foto5.jpg" alt=""></div>
+  <nav id="menu" aria-label="Menu utama">
+    <a class="it" href="#profil" data-v="profil">Profil</a>
+    <a class="it" href="#proyek" data-v="proyek">Proyek</a>
+    <a class="it" href="#keahlian" data-v="keahlian">Keahlian</a>
+    <a class="it" href="#partisi" data-v="partisi">Partisi</a>
+    <a class="it" href="#kontak" data-v="kontak">Kontak</a>
+  </nav>
+  <p id="desc">Lihat profil saya</p>
+</div>
+<section class="view" id="view" aria-live="polite" hidden>
+  <div class="gt" id="gt" aria-hidden="true">Profil</div>
+  <div class="tabs"><button id="tL" aria-label="Bagian sebelumnya">L</button><span id="tname">Profil</span><button id="tR" aria-label="Bagian berikutnya">R</button></div>
+  <div class="body">
+    <div class="pn" id="p-profil" hidden>
+      <div class="prof">
+        <div>
+          <span class="rank st">Rank 5</span>
+          <h1 class="st">Ahmad Ferdian</h1>
+          <div class="box st"><p>Perkenalkan, saya <b>Ahmad Ferdian</b>, yang biasa dipanggil <b>Ferdi</b>.</p><p>Saya mahasiswa baru di program studi Sistem Informasi. Melalui pembuatan website ini, saya ingin mempelajari hal-hal baru.</p></div>
+          <div class="box st"><p>Hobi : Membaca komik/manga, bermain game dan badminton</p></div>
+        </div>
+        <div class="pic st" id="pic" role="img" aria-label="Foto profil">
+          <span class="deck" id="deck"></span>
+          <span class="bar" aria-hidden="true" hidden><i></i></span>
+        </div>
+      </div>
+    </div>
+    <div class="pn" id="p-proyek" hidden>
+      <h2 class="st">Tugas &amp; proyek <em>kuliah</em></h2>
+      <button class="row st on" data-t="Biodata saya sendiri yang sedang Anda lihat ini: dibuat dengan HTML, CSS, dan JavaScript, terinspirasi dari menu jeda Persona 3 Reload."><span class="no">1.</span>Web Biodata Pribadi<span class="chip">Pribadi</span></button>
+      <div class="detail st"><h3>Detail</h3><p id="pd">Biodata saya sendiri yang sedang Anda lihat ini: dibuat dengan HTML, CSS, dan JavaScript, terinspirasi dari menu jeda Persona 3 Reload.</p></div>
+    </div>
+    <div class="pn" id="p-keahlian" hidden>
+      <h2 class="st">Keahlian aku apa yah ?</h2>
+      <div class="sk st"><b>Programming Python</b><div class="seg"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div><span>Berkat dari tugas yang banyak diberikan membuat saya memahami fungsi dari kode python</span></div>
+      <div class="sk st"><b>Badminton</b><div class="seg"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><span>Sebagai hobi saya, memiliki skill yang bisa dibilang cukup biasa</span></div>
+      <div class="sk st"><b>Fotografi</b><div class="seg"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div><span>Dari pengalaman saya dibidang dokumentasi pada badmin dan suka foto koleksi saya, bisa dilihat dibawah beberapa foto saya</span></div>
+      <div class="galw st" id="galw"><h3>Galeri fotografi</h3><div class="gal" id="gal"></div><p class="gal-note" id="galn">Memuat galeri…</p></div>
+    </div>
+    <div class="pn" id="p-partisi" hidden>
+      <h2 class="st">Pilih <em>Partisi</em></h2>
+      <div class="pt st" role="tablist" aria-label="Pilihan partisi">
+        <button type="button" class="opt on" role="tab" id="tab-1" aria-selected="true" aria-controls="pp-1"><span class="no">1.</span>Partisi Satu</button>
+        <button type="button" class="opt" role="tab" id="tab-2" aria-selected="false" aria-controls="pp-2" tabindex="-1"><span class="no">2.</span>Partisi Dua</button>
+      </div>
+      <p class="hint st">Klik pilihan, tekan tombol A, atau gunakan panah atas/bawah untuk berpindah partisi. Gulir di dalam kotak untuk membaca penjelasan lengkap.</p>
+      <!-- ===== PARTISI SATU: ganti judul (<h4>) dan teks (<p>) di tiap kotak ===== -->
+      <section class="pp kp" id="pp-1" role="tabpanel" aria-labelledby="tab-1">
+        <article class="card"><h4>Materi 1 — Mengenal HMSI</h4><div class="sc" tabindex="0" aria-label="Materi 1, bisa digulir"><p class="by">Narasumber: Nabil Nur Fauzan &amp; Syukri</p><p>Himpunan Mahasiswa Sistem Informasi (HMSI) adalah organisasi mahasiswa yang berdiri pada 23 Juli 2016. Organisasi ini menjadi tempat bagi mahasiswa Sistem Informasi untuk menjalin komunikasi, berorganisasi, dan mengembangkan kemampuan diri.</p><p>HMSI juga berfungsi sebagai penghubung antara mahasiswa dengan berbagai informasi dan kebutuhan akademik maupun non-akademik. Melalui HMSI, mahasiswa bisa mendapatkan informasi seputar perlombaan, seminar, dan kegiatan lainnya.</p><h5>Visi HMSI</h5><p>Mewujudkan mahasiswa Sistem Informasi MIPA yang inovatif dan adaptif.</p><p>Visi ini bertujuan mendorong mahasiswa agar kreatif, mampu menciptakan gagasan baru, serta dapat mengikuti perkembangan teknologi dan lingkungan perkuliahan.</p></div></article>
+        <article class="card"><h4>Materi 2 — Pengenalan Sistem Informasi</h4><div class="sc" tabindex="0" aria-label="Materi 2, bisa digulir"><p class="by">Narasumber: Devi Gusmita, S.Kom., M.Kom.</p><p>Sistem Informasi merupakan bidang ilmu yang menggabungkan tiga unsur utama, yaitu teknologi, manajemen, dan bisnis. Ketiganya berperan dalam mengelola informasi serta membantu organisasi menjalankan kegiatan secara efektif.</p><p>Mahasiswa Sistem Informasi tidak hanya perlu menguasai teknologi, tetapi juga harus memiliki kemampuan komunikasi dan memahami kebutuhan suatu organisasi.</p><p>Selain itu, etika komunikasi juga penting diterapkan dalam lingkungan perkuliahan, seperti:</p><ol><li><b>Menjaga kesopanan:</b> Menggunakan bahasa yang santun ketika berkomunikasi.</li><li><b>Memperhatikan waktu:</b> Menghubungi dosen pada waktu yang tepat.</li><li><b>Jelas dalam menyampaikan pesan:</b> Menyusun kalimat agar mudah dipahami.</li><li><b>Menghargai orang lain:</b> Mendengarkan dan menghormati pendapat lawan bicara.</li></ol><p>Penerapan etika tersebut dapat membantu mahasiswa membangun hubungan yang baik dan profesional di lingkungan akademik.</p></div></article>
+      </section>
+      <!-- ===== PARTISI DUA: ganti judul (<h4>) dan teks (<p>) di tiap kotak ===== -->
+      <section class="pp kp dua" id="pp-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+        <article class="card"><h4>Materi 1 — Public Speaking</h4><div class="sc" tabindex="0" aria-label="Materi 1 partisi dua, bisa digulir"><p class="by">Narasumber: Irwansyah</p><p>Public Speaking adalah kemampuan menyampaikan informasi atau gagasan di depan banyak orang dengan tujuan memberikan pemahaman dan memengaruhi pendengar.</p><p>Kemampuan ini sangat berguna bagi mahasiswa, terutama saat presentasi, diskusi, maupun kegiatan organisasi. Agar penyampaian pesan berjalan dengan baik, terdapat beberapa hal yang perlu diperhatikan:</p><ol><li><b>Penampilan:</b> Berpakaian rapi dan memberikan kesan positif.</li><li><b>Tata bahasa:</b> Menggunakan bahasa yang jelas dan mudah dimengerti.</li><li><b>Kontak mata:</b> Menjaga interaksi dengan audiens.</li><li><b>Gesture:</b> Menggunakan gerakan tubuh yang sesuai saat berbicara.</li><li><b>Kepercayaan diri:</b> Berbicara dengan tenang dan tidak terburu-buru.</li></ol><p>Dengan kemampuan public speaking yang baik, mahasiswa dapat menyampaikan pendapat secara lebih percaya diri dan membangun komunikasi yang efektif.</p></div></article>
+        <article class="card"><h4>Materi 2 — Psikologi dan Pengenalan Diri</h4><div class="sc" tabindex="0" aria-label="Materi 2 partisi dua, bisa digulir"><p class="by">Narasumber: Fitri</p><p>Kesehatan psikologis merupakan hal yang perlu diperhatikan mahasiswa, khususnya ketika beradaptasi dari kehidupan SMA ke perkuliahan. Perubahan lingkungan, metode belajar, dan tanggung jawab dapat menjadi tantangan baru yang memicu tekanan atau stres.</p><p>Kehidupan kuliah menuntut mahasiswa untuk lebih mandiri dalam mengatur waktu, mengerjakan tugas, dan membangun hubungan sosial. Oleh karena itu, penting bagi mahasiswa untuk mengenali kondisi diri serta memahami potensi yang dimiliki.</p><p>Salah satu cara untuk mengenal diri sendiri adalah melalui refleksi menggunakan Kompas Jiwa, yang terdiri dari lima bagian:</p><ol><li><b>Titik Balik:</b> Mengingat pengalaman penting yang membawa perubahan dalam kehidupan.</li><li><b>Modal Awal:</b> Mengenali kemampuan, pengalaman, dan pengetahuan yang sudah dimiliki.</li><li><b>Celah Pertumbuhan:</b> Mengetahui kekurangan dan hal-hal yang masih perlu diperbaiki.</li><li><b>Potensi Diri:</b> Menggali kelebihan serta kemampuan yang dapat dikembangkan.</li><li><b>Arah Hidup:</b> Menentukan tujuan dan harapan untuk masa depan.</li></ol><p>Melalui Kompas Jiwa, mahasiswa diharapkan mampu memahami dirinya sendiri, mengembangkan potensi, serta menentukan tujuan yang lebih jelas dalam menjalani kehidupan perkuliahan.</p></div></article>
+      </section>
+    </div>
+    <div class="pn" id="p-kontak" hidden>
+      <h2 class="st">Media komunikasi <em></em></h2>
+      <div class="box st"><p>Berikut akun gmail, instagram dan git saya :</p></div>
+      <div class="links st">
+        <a class="mail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aferdiansisfo15@gmail.com&amp;su=Halo%20Ferdi" target="_blank" rel="noopener"><svg viewBox="0 -2.5 52 42.5" aria-hidden="true" focusable="false"><path fill="#4285f4" d="M3.545 39.4h8.728V18.07L0 8.8v27.055A3.545 3.545 0 0 0 3.545 39.4z"/><path fill="#34a853" d="M39.727 39.4h8.728A3.545 3.545 0 0 0 52 35.855V8.8l-12.273 9.27z"/><path fill="#fbbc04" d="M39.727 4.8v13.27L52 8.8V4.8C52 .4 47-2.1 43.5.5z"/><path fill="#ea4335" d="M12.273 18.07V4.8L26 15.1 39.727 4.8v13.27L26 28.37z"/><path fill="#c5221f" d="M0 4.8v4l12.273 9.27V4.8L8.5.5C5-2.1 0 .4 0 4.8z"/></svg><span>aferdiansisfo15@gmail.com</span></a>
+        <a class="mail ig" href="https://instagram.com/ferzz151" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".65" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="url(#igg)" stroke-width="2.2"/><circle cx="12" cy="12" r="4" fill="none" stroke="url(#igg)" stroke-width="2.2"/><circle cx="17.2" cy="6.8" r="1.3" fill="url(#igg)"/></svg><span>Instagram / @ferzz151</span></a>
+        <a class="mail gh" href="https://github.com/FerZ15" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub / FerZ15</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="keys"><button id="kA"><b>A</b><span id="kAt">Buka</span></button><button id="kB"><b>B</b><span>Kembali</span></button></div>
+<div id="iris" aria-hidden="true"><span id="lbl" class="big"></span></div>
+<div id="slabs" aria-hidden="true">
+  <div class="slab r"></div><div class="slab w"></div><div class="slab n"><span id="lbl2" class="big"></span></div>
+</div>
+<div id="toast" class="off" aria-live="polite"></div>
+<script src="air.js"></script>
+<script src="galeri.js"></script>
+<script src="sfx.js"></script>
+<script src="script.js"></script>
+<script src="fx.js"></script>
+<script src="playlist.js"></script>
+<script src="musik.js"></script>
+</body>
+</html>
