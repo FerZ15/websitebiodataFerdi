@@ -335,9 +335,7 @@ body::after{content:"";position:fixed;inset:0;z-index:5;pointer-events:none;
   .body{padding-top:6.6rem;padding-bottom:5rem}
   #desc{bottom:3.2rem}
 }
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
-}
+/* (aturan "prefers-reduced-motion" dihapus: animasi mengikuti tombol "Animasi" di pojok atas, sama di HP dan laptop) */
 
 /* ===== ANIMASI HIDUP (hanya transform/opacity -> jalur GPU, tidak menurunkan fps) ===== */
 body[data-page="home"] .water::after{content:"";position:absolute;inset:-30% -10%;background:repeating-linear-gradient(105deg,transparent 0 12%,rgba(255,255,255,.05) 12% 17%,transparent 17% 30%);will-change:transform;animation:rays 14s ease-in-out infinite alternate}
@@ -457,7 +455,6 @@ body[data-page="home"] .water::after{content:"";position:absolute;inset:-30% -10
 .lite .view.enter .gt{animation:gtIn 1.1s cubic-bezier(.22,1,.36,1) .22s backwards}
 .lite .view.enter .seg i.on{animation:fillSeg .6s cubic-bezier(.2,1.4,.4,1) 1s backwards}
 .lite .mail{animation:none}
-@media (prefers-reduced-motion:reduce){.gt,.mail,.view.enter .seg i.on{animation-iteration-count:1!important}}
 
 
 /* ===== v3: tulisan muncul halus, tidak tiba-tiba ===== */
@@ -600,7 +597,6 @@ body[data-page="kontak"] .view::before{background:radial-gradient(ellipse 40% 34
 .lite .tabs span::after,.lite .keys b::after,.lite .stt,.lite .stn{animation:none}
 .lite .stt,.lite .stn{animation:startIn .9s cubic-bezier(.22,1,.36,1) backwards .1s}
 .moving #shards i,.moving .tabs span::after,.moving .keys b::after{animation-play-state:paused!important}
-@media (prefers-reduced-motion:reduce){#shards,#cur,#curd{display:none}.rv{opacity:1}}
 
 /* teks materi di dalam kotak: label narasumber, sub-judul, daftar bernomor */
 .card .sc .by{display:inline-block;margin:0 0 .9rem;padding:.05rem .9rem;background:var(--red);color:#fff;font:800 .95rem/1.5 var(--head);letter-spacing:.06em;text-transform:uppercase;clip-path:polygon(4% 0,100% 0,96% 100%,0 100%)}

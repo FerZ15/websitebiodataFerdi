@@ -13,7 +13,7 @@
   var root=document.documentElement,body=document.body,
       view=document.getElementById('view'),
       FINE=window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches,
-      REDUCE=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches,
+      REDUCE=false,   /* tidak lagi mengikuti pengaturan sistem; pakai tombol Animasi */
       $=function(s){return document.querySelector(s)};
   function on(){return !REDUCE&&!document.hidden&&!root.classList.contains('noanim')&&!root.classList.contains('lite')&&!root.classList.contains('moving')}
   function mk(tag,id,cls){var e=document.createElement(tag);if(id)e.id=id;if(cls)e.className=cls;e.setAttribute('aria-hidden','true');return e}

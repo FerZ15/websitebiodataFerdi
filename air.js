@@ -8,8 +8,8 @@
   var cv=document.getElementById('fx');
   if(!cv||!cv.getContext)return;
   var g=cv.getContext('2d'),HOME=document.body.getAttribute('data-page')==='home',
-      LITE=(window.matchMedia&&matchMedia('(pointer:coarse)').matches)||innerWidth<760||(navigator.deviceMemory&&navigator.deviceMemory<=4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4),
-      Q=LITE?.8:1.25,LV=(HOME?1:.55)*Q,GA=HOME?1:.75,MAXB=LITE?110:240,MIN=LITE?14:6,ema=16,af=1,fc=-120,dg=0,TAU=Math.PI*2,rnd=Math.random,
+      LITE=true   /* profil ringan yang sama di HP dan laptop (partikel, resolusi, frame) */,
+      Q=LITE?.8:1.25,LV=(HOME?1:.55)*Q,GA=HOME?1:.75,MAXB=LITE?110:240,MIN=9,ema=16,af=1,fc=-120,dg=0,TAU=Math.PI*2,rnd=Math.random,
       W=0,H=0,dpr=1,calm=false,raf=0,last=0,mx=-999,my=-999,lastTrail=0,rz=0,
       B=[],S=[],K=[],F=[],L=[],R=[],D=[],spr=null,
       PAL=['#ff5fa8','#e8112d','#ffffff','#c63cff','#9be9ff','#ff8ec7'],
@@ -97,7 +97,7 @@
     if(df<MIN)return;                       /* layar 120/144 Hz: tetap ~60 fps, tidak boros */
     if(df<200&&!held){ema+=(df-ema)*.06;
       /* target 60 fps: kalau rata-rata frame > 22 ms, kurangi partikel otomatis (maks 3x) */
-      if(++fc>90&&dg<3&&ema>22){fc=0;dg++;try{sessionStorage.setItem('airq',dg)}catch(e){}if(dg>=2)document.documentElement.classList.add('lite');Q*=.6;LV=(HOME?1:.55)*Q;MAXB=Math.max(30,MAXB*.7|0);fit()}}
+      if(++fc>90&&dg<3&&ema>22){fc=0;dg++;try{sessionStorage.setItem('airq',dg)}catch(e){}if(dg>=3)document.documentElement.classList.add('lite');Q*=.6;LV=(HOME?1:.55)*Q;MAXB=Math.max(30,MAXB*.7|0);fit()}}
     var dt=Math.min(.05,(t-last)/1000||0),i,b,f,o,d,dx,dy,d2;last=t;
     g.clearRect(0,0,W,H);g.fillStyle='#fff';
 
@@ -189,7 +189,7 @@
   /* ingat tingkat kualitas antarhalaman supaya perangkat lambat tidak mulai dari penuh lagi di tiap halaman */
   try{dg=+sessionStorage.getItem('airq')||0}catch(e){}
   for(var z=0;z<dg;z++){Q*=.6;MAXB=Math.max(30,MAXB*.7|0)}
-  LV=(HOME?1:.55)*Q;if(dg>=2)document.documentElement.classList.add('lite');
+  LV=(HOME?1:.55)*Q;if(dg>=3)document.documentElement.classList.add('lite');
   spr=mkSprite();size();
   window.Air={hold:function(h){held=!!h},burst:burst,surge:surge,ripple:ripple,setCalm:function(c){calm=c;if(c)stop();else start()}};
   if(!calm)start();
